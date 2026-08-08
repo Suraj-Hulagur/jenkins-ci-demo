@@ -1,0 +1,7 @@
+{
+  "name": "jenkins-test",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"basic test passed\" && exit 0"
+  }
+}
